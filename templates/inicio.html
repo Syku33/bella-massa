@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Bella Massa Pizzaria</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='style.css') }}">
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</head>
+
+<body class="inicio">
+    <header class="topo">
+        <div class="header">
+            <div class="logo"></div>
+
+            <nav class="menu">
+                <ul>
+                    <li><a href="{{ url_for('inicio') }}">Início</a></li>
+                </ul>
+            </nav>
+
+            <div class="carrinho">
+                <a href="{{ url_for('carrinho') }}">
+                    <img src="{{ url_for('static', filename='carrinho.png') }}" alt="Carrinho">
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="sub-topo">
+        <div class="sub-topo-texto">
+            <h1>A verdadeira experiência de <span style="color: #ff0000; font-style: italic;">pizza!</span></h1>
+            <p>Pizzas artesanais preparadas com ingredientes selecionados, massa fresquinha e muito sabor.</p>
+        </div>
+    </div>
+
+    <div class="qualidades">
+        <div class="entrega">
+            <div class="entrega-titulo">
+                <img src="{{ url_for('static', filename='entrega.png') }}" alt="Entrega rápida">
+                <h2>Entrega rápida</h2>
+            </div>
+
+            <p>Na sua casa!</p>
+        </div>
+
+        <div class="ingredientes">
+            <div class="ingredientes-titulo">
+                <img src="{{ url_for('static', filename='ingredientes.png') }}" alt="Ingredientes frescos">
+                <h2>Ingredientes Frescos</h2>
+            </div>
+
+            <p>Qualidade garantida!</p>
+        </div>
+
+        <div class="pagamento">
+            <div class="pagamento-titulo">
+                <img src="{{ url_for('static', filename='pagamento.png') }}" alt="Pagamento seguro">
+                <h2>Pagamento seguro</h2>
+            </div>
+
+            <p>pix, cartão ou dinheiro!</p>
+        </div>
+
+        <div class="suporte">
+            <div class="suporte-titulo">
+                <img src="{{ url_for('static', filename='suporte.png') }}" alt="Suporte amigável">
+                <h2>Suporte amigável</h2>
+            </div>
+
+            <p>Estamos sempre disponíveis!</p>
+        </div>
+    </div>
+
+    <div class="cardapio">
+        <div class="cardapio-titulo">
+            <span></span>
+            <h1>Nosso Cardápio</h1>
+            <span></span>
+        </div>
+
+        <div class="cartoes">
+            {% for item in Itens %}
+            <div class="Itens">
+                <img src="{{ url_for('static', filename='sabores/' + item.img) }}" alt="{{ item.nome }}">
+                <h3>{{ item.nome }}</h3>
+                <p>R$ {{item.preco}}</p>
+
+                <button onclick="adicionarAoCarrinho('{{ item.nome }}', {{ item.preco }})">Adicionar</button>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+
+    <div class="contato">
+        <button type="button">
+                <img src="{{ url_for('static', filename='iconWH.webp') }}" alt="Contato">
+                <span>Pedir pelo WhatsApp</span>
+            </button>
+    </div>
+
+    <!--<div class="produtoscontainer">
+            {% for conta in Contas %}
+                <div class="cartao">
+                    <h2>{{ conta.nome }}</h2>
+                    <p>R$ {{conta.preco}}<br>
+                    {{conta.descricao}}</p>
+
+                    <button>Comprar</button>
+
+                </div> 
+            {% endfor %}
+        </div>
+    -->
+</body>
+
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Bella Massa Pizzaria</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body class="inicio">
+    <header class="topo">
+        <div class="header">
+            <div class="logo"></div>
+
+            <nav class="menu">
+                <ul>
+                    <li><a href="{{ url_for('inicio') }}">Início</a></li>
+                </ul>
+            </nav>
+
+            <div class="carrinho">
+                <a href="{{ url_for('carrinho') }}">
+                    <img src="{{ url_for('static', filename='carrinho.png') }}" alt="Carrinho">
+                </a>
+            </div>
+        </div>
+
+        <div class="titulo-carrinho">
+            <h2>Carrinho de Compras</h2>
+        </div>
+    </header>
+
+    <main class="pagina-carrinho">
+        <div class="cartoes-carrinho">
+            <div id="lista-carrinho">
+
+            </div>
+        </div>
+
+        <div class="resumo">
+            <h2 id="total">Total: R$ 0,00</h2>
+
+            <button type="button" onclick="portfolio()">Finalizar Compra</button>
+        </div>
+
+    </main>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>

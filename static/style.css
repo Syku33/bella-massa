@@ -1,0 +1,608 @@
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    min-height: 100%;
+}
+
+body {
+    background-color: #000000;
+    color: white;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+
+/* CABEÇALHO */
+
+.topo {
+    width: 100%;
+    max-width: 1100px;
+    height: auto;
+    margin: 0 auto 15px;
+    background-color: #000000;
+    border-radius: 12px;
+}
+
+.header {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: 90px;
+    padding: 10px 25px;
+}
+
+.titulo-carrinho {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin: 20px;
+    text-align: center;
+    transform: translateX(-20px);
+}
+
+.titulo-carrinho h2 {
+    margin: 0;
+}
+
+.resumo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin: 20px;
+    text-align: center;
+    transform: translateX(-20px);
+}
+
+.resumo button {
+    height: 38px;
+    margin-top: auto;
+    background-color: #dc1515;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+    transform: none;
+    transition: background-color 0.2s;
+}
+
+.resumo button:hover {
+    background-color: #ff3030;
+}
+
+.cartoes-carrinho {
+    width: 100%;
+    max-width: 1100px;
+    height: auto;
+    padding: 15px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    border-radius: 15px;
+    color: white;
+}
+
+.item-carrinho {
+    width: 100%;
+    max-width: 190px;
+    height: auto;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    background-color: #301616;
+    border: 1px solid #502626;
+    border-radius: 15px;
+    color: white;
+    transition: transform 0.2s, border-color 0.2s;
+}
+
+.item-carrinho:hover {
+    transform: scale(1.05);
+    border-color: #ff4444;
+}
+
+.item-carrinho h2 {
+    font-size: 16px;
+}
+
+.item-carrinho h2,
+.item-carrinho p {
+    margin: 0;
+}
+
+#lista-carrinho {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+
+.logo {
+    width: 140px;
+    height: 75px;
+    background-image: url('/static/logo1.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.carrinho {
+    margin-left: auto;
+}
+
+.carrinho img {
+    width: 90px;
+    height: 90px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.menu {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.menu ul {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    transition: color 0.2s;
+}
+
+.menu a:hover {
+    color: #ff3838;
+}
+
+
+/* BANNER PRINCIPAL */
+
+.sub-topo {
+    width: 100%;
+    max-width: 1100px;
+    height: 320px;
+    margin: 0 auto;
+    border-radius: 15px;
+    background-image: linear-gradient( to right, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.15)), url('/static/backgroundPC.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+}
+
+.sub-topo-texto {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    padding: 30px;
+    color: white;
+}
+
+.sub-topo-texto h1 {
+    font-size: 42px;
+    line-height: 1.1;
+    margin: 0 0 15px;
+    transform: none;
+}
+
+.sub-topo-texto p {
+    font-size: 20px;
+    line-height: 1.5;
+    margin: 0;
+    transform: none;
+}
+
+
+/* QUALIDADES */
+
+.qualidades {
+    width: 100%;
+    max-width: 1100px;
+    min-height: 80px;
+    margin: 15px auto 0;
+    padding: 15px;
+    background-color: #202020;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 15px;
+    color: white;
+}
+
+.entrega-titulo,
+.ingredientes-titulo,
+.pagamento-titulo,
+.suporte-titulo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    transform: none;
+}
+
+.entrega img,
+.ingredientes img,
+.pagamento img,
+.suporte img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+.entrega p,
+.ingredientes p,
+.pagamento p,
+.suporte p {
+    font-size: 15px;
+    margin: 0;
+    transform: none;
+}
+
+
+/* TÍTULO DO CARDÁPIO */
+
+.cardapio-titulo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin: 35px auto 20px;
+    color: white;
+    font-style: italic;
+    position: static;
+    transform: none;
+}
+
+.cardapio-titulo h1 {
+    font-size: 32px;
+    margin: 0;
+}
+
+.cardapio-titulo span {
+    width: 70px;
+    height: 3px;
+    background-color: red;
+    border-radius: 5px;
+}
+
+
+/* CARDS DAS PIZZAS */
+
+.cartoes {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    transform: none;
+}
+
+.Itens {
+    width: 100%;
+    max-width: 190px;
+    height: auto;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    background-color: #301616;
+    border: 1px solid #502626;
+    border-radius: 15px;
+    color: white;
+    transition: transform 0.2s, border-color 0.2s;
+}
+
+.Itens:hover {
+    transform: translateY(-5px);
+    border-color: #a52b2b;
+}
+
+.Itens img {
+    width: 100%;
+    max-width: 160px;
+    height: 125px;
+    object-fit: contain;
+    transform: none;
+    border-radius: 30px;
+}
+
+.Itens h3 {
+    font-size: 17px;
+    text-align: center;
+    margin: 0;
+    transform: none;
+}
+
+.Itens p {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 0;
+    transform: none;
+}
+
+.Itens button {
+    width: 100%;
+    height: 38px;
+    margin-top: auto;
+    background-color: #dc1515;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+    transform: none;
+    transition: background-color 0.2s;
+}
+
+.Itens button:hover {
+    background-color: #ff3030;
+}
+
+
+/* CONTATO */
+
+.contato {
+    width: 100%;
+    max-width: 1100px;
+    min-height: 150px;
+    margin: 35px auto 20px;
+    padding: 20px 40px;
+    background-image: url('/static/pedir.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    transform: none;
+}
+
+.contato button {
+    width: 100%;
+    max-width: 250px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background-color: #337c11;
+    border: 3px solid #44af13;
+    border-radius: 20px;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    transform: none;
+}
+
+.contato img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    position: static;
+}
+
+.contato span {
+    position: static;
+}
+
+@media screen and (max-width: 767px) {
+    * {
+        box-sizing: border-box;
+    }
+    html,
+    body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+    }
+    body {
+        background-color: black;
+    }
+    /* CABEÇALHO */
+    .topo {
+        width: 100%;
+        height: auto;
+        padding: 10px;
+    }
+    .header {
+        position: relative;
+        flex-direction: column;
+        gap: 10px;
+        padding: 5px;
+    }
+    .logo {
+        width: 100px;
+        height: 65px;
+        transform: none;
+        background-size: contain;
+    }
+    .menu {
+        position: static;
+        transform: none;
+    }
+    .menu ul {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+    .menu a {
+        font-size: 14px;
+    }
+    /* BANNER PRINCIPAL */
+    .sub-topo {
+        width: 100%;
+        height: 220px;
+        background-position: center;
+        border-radius: 12px;
+    }
+    .sub-topo-texto {
+        width: 100%;
+        max-width: 240px;
+        height: auto;
+        padding: 15px;
+    }
+    .sub-topo-texto h1 {
+        font-size: 25px;
+        transform: none;
+    }
+    .sub-topo-texto p {
+        font-size: 16px;
+        transform: none;
+    }
+    /* QUALIDADES */
+    .qualidades {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        height: auto;
+        padding: 15px 10px;
+        gap: 15px 8px;
+        margin-top: 10px;
+    }
+    .entrega-titulo,
+    .ingredientes-titulo,
+    .pagamento-titulo,
+    .suporte-titulo {
+        transform: none;
+        gap: 8px;
+        align-items: center;
+    }
+    .entrega img,
+    .ingredientes img,
+    .pagamento img,
+    .suporte img {
+        width: 35px;
+        height: 35px;
+        object-fit: contain;
+    }
+    .entrega p,
+    .ingredientes p,
+    .pagamento p,
+    .suporte p {
+        transform: none;
+        font-size: 12px;
+        margin: 0;
+    }
+    /* TÍTULO DO CARDÁPIO */
+    .cardapio-titulo {
+        position: static;
+        transform: none;
+        justify-content: center;
+        gap: 10px;
+        margin: 20px 0 10px;
+    }
+    .cardapio-titulo h1 {
+        font-size: 26px;
+        margin: 0;
+    }
+    .cardapio-titulo span {
+        min-width: 25px;
+        max-width: 45px;
+    }
+    /* CARDS DAS PIZZAS */
+    .cartoes {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        padding: 0 10px;
+        margin-top: 15px;
+        transform: none;
+    }
+    .Itens {
+        width: 100%;
+        max-width: none;
+        height: auto;
+        padding: 10px;
+        gap: 8px;
+        border-radius: 12px;
+        justify-content: space-between;
+    }
+    .Itens img {
+        width: 100%;
+        max-width: none;
+        height: 110px;
+        object-fit: contain;
+        transform: none;
+    }
+    .Itens h3 {
+        font-size: 15px;
+        text-align: center;
+        margin: 0;
+        transform: none;
+    }
+    .Itens p {
+        font-size: 17px;
+        font-weight: bold;
+        margin: 0;
+        transform: none;
+    }
+    .Itens button {
+        width: 100%;
+        max-width: none;
+        height: 36px;
+        transform: none;
+        font-size: 14px;
+        border-radius: 8px;
+    }
+    /* CONTATO */
+    .contato {
+        width: 100%;
+        height: 130px;
+        margin-top: 20px;
+        padding: 10px;
+        transform: none;
+        justify-content: center;
+        background-position: center;
+    }
+    .contato button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        width: 100%;
+        max-width: 200px;
+        height: 50px;
+        font-size: 16px;
+        transform: none;
+    }
+    .contato img {
+        width: 30px;
+        height: 30px;
+        transform: none;
+        left: 0;
+        top: 0;
+    }
+    .contato span {
+        left: 0;
+        top: 0;
+    }
+}
